@@ -27,7 +27,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 /data
 /logs
 /logs/database
@@ -48,3 +47,4 @@ src/assets/iconify-icons/generated-icons.css
 !/public/uploads/
 !/public/uploads/**/
 !/public/uploads/**/.gitkeep
+config.bat
