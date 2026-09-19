@@ -116,4 +116,4 @@ module.exports = withPWA({
   reloadOnOnline: true,
   cacheOnFrontEndNav: true,
   aggressiveFrontEndNavCaching: true,
-})(nextConfig)
+})(nextConfig);
